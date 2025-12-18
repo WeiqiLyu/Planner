@@ -1,0 +1,30 @@
+steer_max: 0.4
+steer_min: -0.4
+
+speed_max: 6.              
+speed_min: 1.                 
+
+steer_velocity_max: 3.
+steer_velocity_min: -3.   
+
+acceleration_max: 8.5      
+acceleration_min: -8.5      
+
+local_path_speed_max: 6.    
+local_path_speed_min: 1.      
+
+weight_progress: 1611.7438     # default:100  
+weight_lag: 492.1225           # default:500  
+weight_contour: 259.0172       # default:200    
+weight_steer: 36.7349          # default:20  
+
+
+dt: 0.10                 
+N: 4
+plan_lqr_max_iters: 5
+plan_lqr_max_linesearch_iter: 5
+plan_lqr_eps: 1.5         
+
+
+
+
